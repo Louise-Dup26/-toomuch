@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="#toomuch : un projet sur la saturation d’images et ce qu’il reste quand on les retire.">
+  <title>#toomuch</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-vue="toomuch">
+  <header class="site-header">
+    <nav class="menu" aria-label="Navigation principale">
+      <a href="/" class="logo">#TOOMUCH</a>
+      <a href="#a-propos">À PROPOS</a>
+      <a href="#contact">CONTACT</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="toomuch" class="vue">
+      <div class="texte">
+        <h1>Lancer une impression</h1>
+        <p class="source">Ce projet a été réalisé dans le cadre du cours d’Outils d’expression avec Émilien Lassance et portant sur le thème du Post-Internet.</p>
+        <p>Ouvrons l’œil. Dedans, dehors, en digital ou dans le monde réel, nous sommes saturés d’images. À force de les regarder sans les voir, que retenons-nous vraiment ? Rarement le visuel : plutôt un lieu, une date, une légende, trois mots tapés sous une photo.</p>
+        <p>L’image ne témoigne plus de l’expérience, elle la remplace : ce qui n’est pas photographié n’a pas eu lieu, et ce qui l’est devient la seule preuve d’avoir vécu. Ici, chaque image arrive avec ses métadonnées. Fais glisser le curseur pour la dissoudre et ne garder que les mots qui prétendent l’interpréter.</p>
+      </div>
+
+      <div class="studio">
+        <aside class="filtres" aria-label="Filtres">
+          <h2>Filtres</h2>
+          <div class="presets">
+            <button type="button" data-preset="tout">Tout</button>
+            <button type="button" data-preset="mots">Mots seuls</button>
+            <button type="button" data-preset="images">Images seules</button>
+          </div>
+          <p><label for="voir">Visibilité de l’image</label></p>
+          <input type="range" id="voir" min="0" max="100" value="100">
+          <div class="reglage"><span>Mots</span><span>Image</span></div>
+          <p>Mots à garder</p>
+          <menu>
+            <li><label>Descriptions <input type="checkbox" value="description" checked></label></li>
+            <li><label>Légendes <input type="checkbox" value="legende" checked></label></li>
+            <li><label>Lieux <input type="checkbox" value="lieu" checked></label></li>
+            <li><label>Dates <input type="checkbox" value="date" checked></label></li>
+            <li><label>Photographes <input type="checkbox" value="auteur" checked></label></li>
+            <li><label>Notes du catalogue <input type="checkbox" value="commentaire" checked></label></li>
+            <li><label>Diffusion en ligne <input type="checkbox" value="reseau" checked></label></li>
+            <li><label>Code du fichier <input type="checkbox" value="code" checked></label></li>
+          </menu>
+        </aside>
+
+        <div class="defil">
+          <div class="planche">
+            <div class="page page-1">1</div>
+            <div class="page page-2">2</div>
+            <div class="page page-3">3</div>
+            <div class="page page-4">4</div>
+            <div class="page page-5">5</div>
+            <div class="page page-6">6</div>
+            <div class="page page-7">7</div>
+            <div class="page page-8">8</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="a-propos" class="vue texte">
+      <h1>À propos</h1>
+      <p>Ce projet a été réalisé dans le cadre du cours d’Outils d’expression avec Émilien Lassance et portant sur le thème du Post-Internet.</p>
+      <p>Il part d’une question : que garde-t-on d’une image une fois le visuel retiré ? Les photographies viennent de la Library of Congress (Flickr Commons), qui n’y signale aucune restriction connue à la publication. Elles servent ici de traces du vécu. Leurs mots (descriptions, légendes, lieux, dates, notes du catalogue, chiffres de diffusion, code du fichier) viennent remplacer l’interprétation. Les contradictions des notices sont conservées telles quelles.</p>
+      <h2>Imprimer</h2>
+      <p>Chaque édition est unique. « Mettre en page » affiche la planche de 8 pages à plier, « Imprimer ! » l’envoie en A4 paysage. Les filtres s’appliquent aussi à l’impression.</p>
+      <h2>Code ouvert</h2>
+      <p>Les textes et les images se modifient dans <code>js/archives.js</code> et le dossier <code>images/</code>. Chaque image garde sa propre licence.</p>
+    </section>
+
+    <section id="contact" class="vue texte">
+      <h1>Contact</h1>
+      <p>Pour toutes questions ou tous besoins de renseignements : <a href="mailto:julie.bouhier@duperre.org">julie.bouhier@duperre.org</a></p>
+      <p>Élève en 3ème année de DNMADE Graphisme
+      <p>Mention Image et Design Éditorial à l'École Duperré, Paris.</p>
+      <p>Ce projet fait également suite à mon mémoire orienté autour de la question documentaire et de la place de l'image aujourd'hui.</p>
+    </section>
+  </main>
+
+  <div class="actions">
+    <button id="domore">Encore !</button>
+    <button id="doregen">Recommencer</button>
+    <button id="dolayout">Mettre en page</button>
+    <button id="doprint">Imprimer !</button>
+  </div>
+
+  <script>
+    document.querySelector("#dolayout").onclick = () => {
+      document.body.classList.toggle('printpreview');
+    }
+    document.querySelector("#doprint").onclick = () => {
+      window.print();
+    }
+  </script>
+  <script src="js/archives.js"></script>
+  <script src="js/edition.js"></script>
+</body>
+</html>
