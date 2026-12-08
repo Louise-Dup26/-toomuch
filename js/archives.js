@@ -1,3 +1,6 @@
+// Une entrée = une image et tous les mots qui l'entourent.
+// Source : notices de la Library of Congress sur Flickr Commons (« aucune restriction connue »).
+// Les contradictions des notices sont conservées telles quelles. Les descriptions visuelles sont de l'auteur du site.
 const ARCHIVES = [
   {
     "src": "images/archive-01.jpg",
@@ -74,7 +77,7 @@ const ARCHIVES = [
     "lieu": "Detroit, Michigan",
     "date": "Juillet 1941",
     "commentaire": "Annotation sur le négatif ou sa pochette. Transfert de l’Office of War Information, 1944.",
-    "reseau": "Flickr Commons, mis en ligne le 24 février 2023. 8 776 vues, 31 favoris, 0 commentaires (au 6 déc. 2026). #beautysalon #hairsalon #detroitmi",
+    "reseau": "Flickr Commons, mis en ligne le 24 février 2023. 8 776 vues, 31 favoris, 0 commentaire (au 6 déc. 2026). #beautysalon #hairsalon #detroitmi",
     "exif": {
       "Fichier": "archive-04.jpg",
       "Cote": "LC-USW3-016623-C",
@@ -97,7 +100,7 @@ const ARCHIVES = [
     "lieu": "Wilson, Wyoming",
     "date": "1958",
     "commentaire": "Commande Sports Illustrated, job x5306. Boîte : « Haying, Pack trip, Picnic River bank, Fishing trip ».",
-    "reseau": "Flickr Commons, mis en ligne le 12 mai 2023. 12 379 vues, 54 favoris, 1 commentaires (au 6 déc. 2026).",
+    "reseau": "Flickr Commons, mis en ligne le 12 mai 2023. 12 379 vues, 54 favoris, 1 commentaire (au 6 déc. 2026).",
     "exif": {
       "Fichier": "archive-05.jpg",
       "Cote": "LC-F905-12421",
@@ -119,7 +122,7 @@ const ARCHIVES = [
     "lieu": "The Hamptons, Long Island, New York",
     "date": "Août 1956",
     "commentaire": "Commande Sports Illustrated « The Hamptons », job x3971. Classée parmi les rejets. Contradiction : date du catalogue 1956, note de boîte « Aug 26 ’55 ».",
-    "reseau": "Flickr Commons, mis en ligne le 12 mai 2023. 12 012 vues, 39 favoris, 1 commentaires (au 6 déc. 2026). #hamptons #longisland #thehamptons",
+    "reseau": "Flickr Commons, mis en ligne le 12 mai 2023. 12 012 vues, 39 favoris, 1 commentaire (au 6 déc. 2026). #hamptons #longisland #thehamptons",
     "exif": {
       "Fichier": "archive-06.jpg",
       "Cote": "LC-F905-08666",
@@ -141,7 +144,7 @@ const ARCHIVES = [
     "lieu": "Hong Kong",
     "date": "1959",
     "commentaire": "Commande Sports Illustrated, job x5826 : « Sightseeing in Hong Kong ».",
-    "reseau": "Flickr Commons, mis en ligne le 12 mai 2023. 10 020 vues, 33 favoris, 1 commentaires (au 6 déc. 2026).",
+    "reseau": "Flickr Commons, mis en ligne le 12 mai 2023. 10 020 vues, 33 favoris, 1 commentaire (au 6 déc. 2026).",
     "exif": {
       "Fichier": "archive-07.jpg",
       "Cote": "LC-F905-15934",
@@ -163,7 +166,7 @@ const ARCHIVES = [
     "lieu": "Mill Reef, Antigua",
     "date": "Entre 1940 et 1970 (environ)",
     "commentaire": "Contradiction : le sujet indexé est « Guatemala--Antigua », la note manuscrite dit « Mill Reef - Antigua ». Boîte : « Picnics - Around the World ».",
-    "reseau": "Flickr Commons, mis en ligne le 9 juin 2023. 8 129 vues, 15 favoris, 1 commentaires (au 6 déc. 2026). #antigua #millreef",
+    "reseau": "Flickr Commons, mis en ligne le 9 juin 2023. 8 129 vues, 15 favoris, 1 commentaire (au 6 déc. 2026). #antigua #millreef",
     "exif": {
       "Fichier": "archive-08.jpg",
       "Cote": "LC-F905-14050",
@@ -207,7 +210,7 @@ const ARCHIVES = [
     "lieu": "Harriman, comté d’Orange, New York",
     "date": "Septembre 1963",
     "commentaire": "Commande Sports Illustrated, job x9525. Boîte : « Fashions, Arden - N.Y. Harriman Estate ».",
-    "reseau": "Flickr Commons, mis en ligne le 3 août 2023. 6 538 vues, 23 favoris, 0 commentaires (au 6 déc. 2026).",
+    "reseau": "Flickr Commons, mis en ligne le 3 août 2023. 6 538 vues, 23 favoris, 0 commentaire (au 6 déc. 2026).",
     "exif": {
       "Fichier": "archive-10.jpg",
       "Cote": "LC-F905-26060",
@@ -229,7 +232,7 @@ const ARCHIVES = [
     "lieu": "Nantucket, Massachusetts",
     "date": "7 août 1957",
     "commentaire": "Commande Sports Illustrated, job x4683 : « Nantucket Essay ». Boîte : « #10-16 Harbor ».",
-    "reseau": "Flickr Commons, mis en ligne le 6 octobre 2023. 6 498 vues, 17 favoris, 0 commentaires (au 6 déc. 2026).",
+    "reseau": "Flickr Commons, mis en ligne le 6 octobre 2023. 6 498 vues, 17 favoris, 0 commentaire (au 6 déc. 2026).",
     "exif": {
       "Fichier": "archive-11.jpg",
       "Cote": "LC-F905-40430",
@@ -251,7 +254,7 @@ const ARCHIVES = [
     "lieu": "Nassau, Bahamas",
     "date": "Février 1960",
     "commentaire": "Commande Sports Illustrated, job x6552 : « Nassau’s Lyford Cay Club ».",
-    "reseau": "Flickr Commons, mis en ligne le 6 octobre 2023. 6 378 vues, 21 favoris, 0 commentaires (au 6 déc. 2026). #sea #dog",
+    "reseau": "Flickr Commons, mis en ligne le 6 octobre 2023. 6 378 vues, 21 favoris, 0 commentaire (au 6 déc. 2026). #sea #dog",
     "exif": {
       "Fichier": "archive-12.jpg",
       "Cote": "LC-F905-20998",
@@ -330,6 +333,323 @@ const ARCHIVES = [
       "Droits": "Aucune restriction connue",
       "Source": "flickr.com/photos/library_of_congress/53414552979",
       "Permalien": "hdl.loc.gov/loc.pnp/highsm.31299"
+    }
+  },
+  {
+    "src": "images/archive-16.jpg",
+    "ratio": "1024/697",
+    "description": "Un hockeyeur au maillot n° 3 se détache net ; les autres joueurs ne sont que des traînées floues ; derrière la bande, un public dense devant un chalet.",
+    "legende": "Switzerland Hockey",
+    "auteur": "Toni Frissell (1907-1988)",
+    "lieu": "Klosters, Suisse",
+    "date": "Mars 1959",
+    "commentaire": "Titre, date et mots-clés d’après les informations jointes aux items. Job FRISSELL 1959-06 : noir et blanc et couleur. Boîte : « Klosters, 2. Formerly known as Klosters-Serneus ».",
+    "reseau": "Flickr Commons, mis en ligne le 22 décembre 2023. 7 187 vues, 13 favoris, 0 commentaire (au 6 déc. 2026).",
+    "exif": {
+      "Fichier": "archive-16.jpg",
+      "Cote": "LC-F905-17987",
+      "Support": "Diapositive couleur 35 mm",
+      "Fonds": "Toni Frissell photograph collection",
+      "Dimensions": "1024 × 697",
+      "Poids": "437 Ko",
+      "Droits": "Aucune restriction connue",
+      "Source": "flickr.com/photos/library_of_congress/53414677755",
+      "Permalien": "hdl.loc.gov/loc.pnp/tofr.17987"
+    }
+  },
+  {
+    "src": "images/archive-17.jpg",
+    "ratio": "1024/665",
+    "description": "Une jeune fille souffle les bougies d’un gâteau ; derrière elle, des hommes en costume sourient ; un micro sur pied et une coupe sont au premier plan.",
+    "legende": "[Image from LOOK - Job 62-9804 titled Hayley Mills]",
+    "auteur": "Charlotte Brooks (1918-2014)",
+    "lieu": "Lieu non renseigné",
+    "date": "17 avril 1962 (date d’ajout à la photothèque de Look)",
+    "commentaire": "Reportage LOOK - Job 62-9804 : Hayley Mills. Titre établi par le personnel de la bibliothèque. Sujets : anniversaires, gâteaux. La date indiquée n’est pas celle de la prise de vue.",
+    "reseau": "Flickr Commons, mis en ligne le 16 janvier 2024. 15 384 vues, 54 favoris, 2 commentaires (au 6 déc. 2026).",
+    "exif": {
+      "Fichier": "archive-17.jpg",
+      "Cote": "LC-L9-62-9804-O, n° 27",
+      "Support": "Négatif sur film",
+      "Fonds": "Look magazine photograph collection",
+      "Dimensions": "1024 × 665",
+      "Poids": "286 Ko",
+      "Droits": "Aucune restriction connue",
+      "Source": "flickr.com/photos/library_of_congress/53467976758",
+      "Permalien": "hdl.loc.gov/loc.pnp/ds.09618"
+    }
+  },
+  {
+    "src": "images/archive-18.jpg",
+    "ratio": "693/1024",
+    "description": "Une femme en pull bleu tire un fil de fromage d’un caquelon orange ; un homme en anorak rouge rit ; une montagne enneigée derrière, une bouteille de kirsch sur la nappe.",
+    "legende": "Food: Miss Legendre and Cheese Fondue",
+    "auteur": "Toni Frissell (1907-1988)",
+    "lieu": "Hôtel Christiania, Zermatt, Suisse",
+    "date": "1959",
+    "commentaire": "Commande Sports Illustrated, job x5906. Contradiction : « Miss Barbara Legendre » dans l’assignation, « Miss Bokara Legendre » dans la note de boîte. Sont aussi cités « Varien Bacon » et le guide Elias Julen.",
+    "reseau": "Flickr Commons, mis en ligne le 12 avril 2024. 13 332 vues, 51 favoris, 0 commentaire (au 6 déc. 2026).",
+    "exif": {
+      "Fichier": "archive-18.jpg",
+      "Cote": "LC-F905-16165",
+      "Support": "Diapositive couleur 35 mm",
+      "Fonds": "Toni Frissell photograph collection",
+      "Dimensions": "693 × 1024",
+      "Poids": "402 Ko",
+      "Droits": "Aucune restriction connue",
+      "Source": "flickr.com/photos/library_of_congress/53649284705",
+      "Permalien": "hdl.loc.gov/loc.pnp/tofr.16165"
+    }
+  },
+  {
+    "src": "images/archive-19.jpg",
+    "ratio": "1024/737",
+    "description": "Une femme en chemisier et jupe à carreaux dessine une carte des États-Unis découpée en comtés, posée sur des tréteaux ; une seconde carte est inclinée à gauche.",
+    "legende": "[Woman creating map of United States showing states and counties], 8/12/22",
+    "auteur": "Non crédité (National Photo Company)",
+    "lieu": "Lieu non renseigné",
+    "date": "12 août 1922",
+    "commentaire": "Titre établi par le personnel. Don de Herbert A. French, 1947. Le négatif sur verre peut montrer des traînées et défauts dus à la détérioration naturelle des revêtements.",
+    "reseau": "Flickr Commons, mis en ligne le 12 août 2024. 4 301 vues, 13 favoris, 0 commentaire (au 6 déc. 2026).",
+    "exif": {
+      "Fichier": "archive-19.jpg",
+      "Cote": "LC-F81-20177",
+      "Support": "Négatif sur verre, 5 × 7 po. ou moins",
+      "Fonds": "National Photo Company Collection",
+      "Dimensions": "1024 × 737",
+      "Poids": "152 Ko",
+      "Droits": "Aucune restriction connue",
+      "Source": "flickr.com/photos/library_of_congress/53918749729",
+      "Permalien": "hdl.loc.gov/loc.pnp/npcc.23258"
+    }
+  },
+  {
+    "src": "images/archive-20.jpg",
+    "ratio": "1024/691",
+    "description": "Quatre femmes en chapeaux et un homme en costume entourent un très grand globe ; des cartes couvrent le mur, un autre globe est à droite.",
+    "legende": "[A man and four women examine a large globe in the Geography and Map Division of the Library of Congress, Washington, D.C.]",
+    "auteur": "Library of Congress",
+    "lieu": "Division de géographie et cartes, Library of Congress, Washington, D.C.",
+    "date": "Vers 1949",
+    "commentaire": "Titre établi par le personnel. Sujets : globes, cartes, bibliothèques (1940-1960).",
+    "reseau": "Flickr Commons, mis en ligne le 12 août 2024. 10 921 vues, 94 favoris, 7 commentaires (au 6 déc. 2026).",
+    "exif": {
+      "Fichier": "archive-20.jpg",
+      "Cote": "LOT 15566, n° 26",
+      "Support": "Transparent noir et blanc monté entre verres, 35 mm",
+      "Fonds": "Library of Congress, Prints and Photographs Division",
+      "Dimensions": "1024 × 691",
+      "Poids": "305 Ko",
+      "Droits": "Aucune restriction connue",
+      "Source": "flickr.com/photos/library_of_congress/53918847620",
+      "Permalien": "hdl.loc.gov/loc.pnp/ppmsca.84488"
+    }
+  },
+  {
+    "src": "images/archive-21.jpg",
+    "ratio": "793/1024",
+    "description": "Un homme en veste règle une horloge à balancier ; une quinzaine de pendules et d’horloges couvrent les murs et le sol.",
+    "legende": "[Man with clocks]",
+    "auteur": "Harris & Ewing",
+    "lieu": "États-Unis (sans précision)",
+    "date": "[1923], d’après des négatifs voisins",
+    "commentaire": "Titre établi par le personnel. Date déduite de négatifs de la même série. Don de Harris & Ewing, Inc., 1955.",
+    "reseau": "Flickr Commons, mis en ligne le 14 mars 2025. 3 517 vues, 14 favoris, 0 commentaire (au 6 déc. 2026).",
+    "exif": {
+      "Fichier": "archive-21.jpg",
+      "Cote": "LC-H234-A-7525",
+      "Support": "Négatif sur verre, 4 × 5 po. ou moins",
+      "Fonds": "Harris & Ewing photograph collection",
+      "Dimensions": "793 × 1024",
+      "Poids": "305 Ko",
+      "Marquage": "A-7525 (haut gauche)",
+      "Droits": "Aucune restriction connue",
+      "Source": "flickr.com/photos/library_of_congress/54386530608",
+      "Permalien": "hdl.loc.gov/loc.pnp/hec.43705"
+    }
+  },
+  {
+    "src": "images/archive-22.jpg",
+    "ratio": "703/1024",
+    "description": "Un cortège d’enfants déguisés (nains, princesse, roi) descend une rue enneigée sous un clocher ; une pancarte, en partie lisible, est portée à droite.",
+    "legende": "Sports Illustrated, St. Anton, Austria",
+    "auteur": "Toni Frissell (1907-1988)",
+    "lieu": "Sankt Anton am Arlberg, Tyrol, Autriche",
+    "date": "Janvier 1955",
+    "commentaire": "Commande Sports Illustrated, job x2565. Le cortège est le carnaval des enfants de Lech, qui joue Blanche-Neige. Contradiction : le titre et le sujet disent St. Anton, la note dit Lech.",
+    "reseau": "Flickr Commons, mis en ligne le 2 juin 2025. 2 591 vues, 7 favoris, 0 commentaire (au 6 déc. 2026).",
+    "exif": {
+      "Fichier": "archive-22.jpg",
+      "Cote": "LC-F905-05399",
+      "Support": "Diapositive couleur 35 mm",
+      "Fonds": "Toni Frissell photograph collection",
+      "Dimensions": "703 × 1024",
+      "Poids": "460 Ko",
+      "Droits": "Aucune restriction connue",
+      "Source": "flickr.com/photos/library_of_congress/54563198958",
+      "Permalien": "hdl.loc.gov/loc.pnp/tofr.05399"
+    }
+  },
+  {
+    "src": "images/archive-23.jpg",
+    "ratio": "1024/762",
+    "description": "Une grande salle de bureaux : des femmes assises à des tables chargées de courrier, un homme debout, des lampes suspendues et un grillage au fond.",
+    "legende": "Dead letter office",
+    "auteur": "Bain News Service (éditeur)",
+    "lieu": "Lieu non renseigné",
+    "date": "Non datée (« circa 1900 » sur Flickr)",
+    "commentaire": "Titre d’après des données non vérifiées de la Bain News Service. Contradiction : « aucune date enregistrée » sur la fiche, « circa 1900 » sur Flickr.",
+    "reseau": "Flickr Commons, mis en ligne le 6 février 2026. 3 822 vues, 11 favoris, 1 commentaire (au 6 déc. 2026).",
+    "exif": {
+      "Fichier": "archive-23.jpg",
+      "Cote": "LC-B2-98-4",
+      "Support": "Négatif sur verre, 5 × 7 po. ou moins",
+      "Fonds": "Bain News Service photograph collection",
+      "Dimensions": "1024 × 762",
+      "Poids": "160 Ko",
+      "Marquage": "DEAD LETTER OFFICE · 98-4",
+      "Droits": "Aucune restriction connue",
+      "Source": "flickr.com/photos/library_of_congress/55080292002",
+      "Permalien": "hdl.loc.gov/loc.pnp/ggbain.00566"
+    }
+  },
+  {
+    "src": "images/archive-24.jpg",
+    "ratio": "1024/734",
+    "description": "Cinq femmes en toges et mortiers posent devant des colonnes ; l’une porte un grand bouquet.",
+    "legende": "American University Graduation #2",
+    "auteur": "Non crédité (National Photo Company)",
+    "lieu": "Lieu non renseigné",
+    "date": "[1924], d’après des négatifs voisins",
+    "commentaire": "Titre d’après des données non vérifiées de la National Photo Company. Don de Herbert A. French, 1947. Détérioration possible du négatif sur verre.",
+    "reseau": "Flickr Commons, mis en ligne le 8 mai 2026. 7 009 vues, 1 favori, 0 commentaire (au 6 déc. 2026).",
+    "exif": {
+      "Fichier": "archive-24.jpg",
+      "Cote": "LC-F81-31062",
+      "Support": "Négatif sur verre, 5 × 7 po. ou moins",
+      "Fonds": "National Photo Company Collection",
+      "Dimensions": "1024 × 734",
+      "Poids": "143 Ko",
+      "Marquage": "#2",
+      "Droits": "Aucune restriction connue",
+      "Source": "flickr.com/photos/library_of_congress/55257044781",
+      "Permalien": "hdl.loc.gov/loc.pnp/npcc.25765"
+    }
+  },
+  {
+    "src": "images/archive-25.jpg",
+    "ratio": "1024/585",
+    "description": "Deux vues presque identiques d’une boule miroir : le photographe, son appareil sur trépied et un grand hôtel s’y reflètent, déformés.",
+    "legende": "Globe reflection, Fort William Henry Hotel, Lake George",
+    "auteur": "G. S. (George S.) Irish",
+    "lieu": "Fort William Henry Hotel, Lake George, New York ; atelier à Glen’s Falls",
+    "date": "[187-]",
+    "commentaire": "Titre d’après l’objet. Achat à Jeffrey Kraus, 2011. Ancienne cote « AP 1005 ». Le vendeur est écrit « Vender » dans la fiche. Le titre Flickr est « In celebration of the 5th International Stereoscopy Day! ».",
+    "reseau": "Flickr Commons, mis en ligne le 18 juin 2026. 9 792 vues, 70 favoris, 3 commentaires (au 6 déc. 2026).",
+    "exif": {
+      "Fichier": "archive-25.jpg",
+      "Cote": "LC-DIG-stereo-1s02976",
+      "Classement": "STEREO SUBJ FILE - Photographers",
+      "Support": "Épreuve à l’albumine sur carte stéréoscopique",
+      "Fonds": "Library of Congress, Prints and Photographs Division",
+      "Dimensions": "1024 × 585",
+      "Poids": "259 Ko",
+      "Marquage": "34. Globe Reflection, Fort William Henry Hotel, Lake George. · G. S. Irish, Photographer, Glen’s Falls, N. Y.",
+      "Droits": "Aucune restriction connue",
+      "Source": "flickr.com/photos/library_of_congress/55342266727",
+      "Permalien": "hdl.loc.gov/loc.pnp/stereo.1s02976"
+    }
+  },
+  {
+    "src": "images/archive-26.jpg",
+    "ratio": "1024/782",
+    "description": "Une salle bondée d’enfants et d’adultes tous tournés vers le même point ; deux enfants portent la main à la bouche ; charpente apparente au plafond.",
+    "legende": "Tulare County, California. FSA (Farm Security Administration) farm workers’ camp. At the movies",
+    "auteur": "Russell Lee (1903-1986)",
+    "lieu": "Comté de Tulare, Californie",
+    "date": "Février 1942",
+    "commentaire": "Titre et informations d’après la fiche de légende. Transfert de l’Office of War Information, 1944.",
+    "reseau": "Flickr Commons, mis en ligne le 10 juillet 2026. 2 648 vues, 9 favoris, 0 commentaire (au 6 déc. 2026).",
+    "exif": {
+      "Fichier": "archive-26.jpg",
+      "Cote": "LC-USF34-071702-D",
+      "Support": "Négatif sur film de sécurité, 3 1/4 × 4 1/4 po. ou moins",
+      "Fonds": "Farm Security Administration – Office of War Information",
+      "Dimensions": "1024 × 782",
+      "Poids": "368 Ko",
+      "Marquage": "71702-D",
+      "Droits": "Aucune restriction connue",
+      "Source": "flickr.com/photos/library_of_congress/55384268337",
+      "Permalien": "hdl.loc.gov/loc.pnp/fsa.8c23839"
+    }
+  },
+  {
+    "src": "images/archive-27.jpg",
+    "ratio": "1024/711",
+    "description": "Sous la marquise d’un cinéma, un homme en chapeau traverse le trottoir ; des voitures sont garées, des passants s’éloignent dans la rue.",
+    "legende": "Street scene showing movie theater, probably in the vicinity of Lancaster, Ohio",
+    "auteur": "Ben Shahn (1898-1969)",
+    "lieu": "Lancaster, Ohio (« probablement »)",
+    "date": "Août 1938",
+    "commentaire": "Légende générale de la série : Lancaster, ville « très prospère », siège du comté de Fairfield ; la fiche contient la faute de frappe « Lancasterhas ». Titre et informations d’après la fiche de légende.",
+    "reseau": "Flickr Commons, mis en ligne le 10 juillet 2026. 5 597 vues, 20 favoris, 0 commentaire (au 6 déc. 2026).",
+    "exif": {
+      "Fichier": "archive-27.jpg",
+      "Cote": "LC-USF33-006389-M3",
+      "Support": "Négatif nitrate, 35 mm",
+      "Fonds": "Farm Security Administration – Office of War Information",
+      "Dimensions": "1024 × 711",
+      "Poids": "264 Ko",
+      "Marquage": "ONE WILD NIGHT · JUNE LANG · LYLE TALBOT · COOL (enseigne)",
+      "Droits": "Aucune restriction connue",
+      "Source": "flickr.com/photos/library_of_congress/55385327578",
+      "Permalien": "hdl.loc.gov/loc.pnp/fsa.8a17572"
+    }
+  },
+  {
+    "src": "images/archive-28.jpg",
+    "ratio": "1024/728",
+    "description": "Des enfants en file sur le trottoir devant la vitrine « City Barber Shop » ; certains sont pieds nus, une fille tient un jouet en peluche.",
+    "legende": "Schoolchildren waiting in line to go to the movies, San Augustine, Texas",
+    "auteur": "Russell Lee (1903-1986)",
+    "lieu": "San Augustine, Texas",
+    "date": "Avril 1939",
+    "commentaire": "Titre et informations d’après la fiche de légende. Transfert de l’Office of War Information, 1944.",
+    "reseau": "Flickr Commons, mis en ligne le 10 juillet 2026. 4 771 vues, 21 favoris, 1 commentaire (au 6 déc. 2026).",
+    "exif": {
+      "Fichier": "archive-28.jpg",
+      "Cote": "LC-USF33-012141-M1",
+      "Support": "Négatif nitrate, 35 mm",
+      "Fonds": "Farm Security Administration – Office of War Information",
+      "Dimensions": "1024 × 728",
+      "Poids": "251 Ko",
+      "Marquage": "CITY BARBER SHOP (enseigne)",
+      "Droits": "Aucune restriction connue",
+      "Source": "flickr.com/photos/library_of_congress/55385327983",
+      "Permalien": "hdl.loc.gov/loc.pnp/fsa.8a25903"
+    }
+  },
+  {
+    "src": "images/archive-29.jpg",
+    "ratio": "720/1024",
+    "description": "Une caissière dans sa cabine « Cool Comfort » ; deux femmes en chapeau achètent leur place ; un ours polaire gonflable surplombe l’entrée ; des ampoules couvrent la marquise.",
+    "legende": "Movie theatre, Chicago, Illinois",
+    "auteur": "John Vachon (1914-1975)",
+    "lieu": "Chicago, Illinois",
+    "date": "Juillet 1940",
+    "commentaire": "Titre et informations d’après la fiche de légende. Transfert de l’Office of War Information, 1944.",
+    "reseau": "Flickr Commons, mis en ligne le 10 juillet 2026. 6 989 vues, 17 favoris, 0 commentaire (au 6 déc. 2026).",
+    "exif": {
+      "Fichier": "archive-29.jpg",
+      "Cote": "LC-USF33-001965-M3",
+      "Support": "Négatif nitrate, 35 mm",
+      "Fonds": "Farm Security Administration – Office of War Information",
+      "Dimensions": "720 × 1024",
+      "Poids": "271 Ko",
+      "Marquage": "IT’S COOL INSIDE · NEWLY AIR-CONDITIONED · MONROE (enseignes)",
+      "Droits": "Aucune restriction connue",
+      "Source": "flickr.com/photos/library_of_congress/55385333978",
+      "Permalien": "hdl.loc.gov/loc.pnp/fsa.8a06726"
     }
   }
 ];
