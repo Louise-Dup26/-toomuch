@@ -65,6 +65,7 @@ body.printpreview {
 @media print {
   @page {
     size: A4 landscape;
+    margin: 0;
   }
 
   body.printpreview {
@@ -369,3 +370,11 @@ body { background: var(--bureau); }
 .archive figcaption { font-size: 1cqw; }
 .archive pre, .fichier { font-size: 1cqw; }
 .archive .photo { margin: 1cqw; }
+
+.printpreview .planche { margin: 0 auto; }
+
+@media print {
+  .studio, .defil { display: block; overflow: visible; }
+  .printpreview .planche { position: absolute; inset: 0; margin: auto; box-shadow: none; }
+  .page { box-shadow: none; }
+}
