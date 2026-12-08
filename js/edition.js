@@ -264,11 +264,16 @@
   function route() {
     const v = ['toomuch', 'a-propos', 'contact'].find(x => x === location.hash.slice(1)) || 'toomuch';
     document.body.dataset.vue = v;
-    document.querySelectorAll('.menu a').forEach(a => a.toggleAttribute('aria-current', a.hash === '#' + v));
+    document.querySelectorAll('.menu a').forEach(a => a.toggleAttribute('aria-current', a.hash === '#' + v || (a.classList.contains('logo') && v === 'toomuch')));
     scrollTo(0, 0);
   }
   addEventListener('hashchange', route);
   route();
+  document.querySelector('.logo').addEventListener('click', e => {
+    e.preventDefault();
+    history.replaceState(null, '', location.pathname);
+    location.reload();
+  });
 
   construire();
 })();
